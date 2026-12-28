@@ -1,0 +1,44 @@
+
+# WordPress core
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/license.txt
+/readme.html
+/xmlrpc.php
+
+# Sensitive files
+wp-config.php
+.env
+.htaccess
+*.sql
+
+# Uploads and backups
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/updraft/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Development files
+.vscode/
+*.log
+*.zip
+
+# Ignore all themes except our custom theme
+/wp-content/themes/*
+!/wp-content/themes/dental-generatepress/
+
+# Ignore all plugins except our custom plugins
+/wp-content/plugins/*
+!/wp-content/plugins/dental-callback/
+!/wp-content/plugins/dental-blocks/
+
+# WordPress generated files
+/wp-content/index.php
+/wp-content/languages/
+/wp-content/upgrade-temp-backup/h
